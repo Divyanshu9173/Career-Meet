@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { createPageMetadata } from "../seo";
 import ContactSection from "../components/contact-section";
 
@@ -94,11 +95,11 @@ export default function OfflineAdmissionsPage() {
     <main className="offline-page" id="top">
       <header className="site-header">
         <div className="header-inner">
-          <a className="brand" href="/" aria-label="CareerMeet home">
+          <Link className="brand" href="/" aria-label="CareerMeet home">
             <Image src="/careermeet-logo.svg" alt="CareerMeet — Your Future, Our Guidance" width={212} height={71} priority />
-          </a>
+          </Link>
           <nav className="main-nav" aria-label="Main navigation">
-            <a href="/">Home</a>
+            <Link href="/">Home</Link>
             <a href="/online-admissions">Online Admissions <span className="nav-chevron" /></a>
             <a className="active" aria-current="page" href="/offline-admissions">Offline Admissions <span className="nav-chevron" /></a>
             <a href="/about">About Us</a>
