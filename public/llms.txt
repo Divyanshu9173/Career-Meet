@@ -1,0 +1,9 @@
+# CareerMeet
+
+> CareerMeet helps students explore online and offline undergraduate and postgraduate degree programs with admission guidance.
+
+## Main pages
+
+- [Home](/): Overview of CareerMeet and its admission pathways.
+- [Online Admissions](/online-admissions): Online undergraduate and postgraduate programs and admission guidance.
+- [Offline Admissions](/offline-admissions): Offline undergraduate and postgraduate degree programs and guidance.

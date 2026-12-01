@@ -34,3 +34,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## SEO deployment setting
+
+Set `SITE_URL` to the canonical public origin before deploying (for example, `https://your-domain.com`, with no path). This enables canonical URLs, absolute social metadata, the sitemap, the robots sitemap entry, and Organization structured data. These absolute URLs are omitted while `SITE_URL` is unset so development or placeholder URLs are not published to crawlers.
