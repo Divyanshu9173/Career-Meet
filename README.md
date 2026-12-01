@@ -37,4 +37,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ## SEO deployment setting
 
-Set `SITE_URL` to the canonical public origin before deploying (for example, `https://your-domain.com`, with no path). This enables canonical URLs, absolute social metadata, the sitemap, the robots sitemap entry, and Organization structured data. These absolute URLs are omitted while `SITE_URL` is unset so development or placeholder URLs are not published to crawlers.
+Set `SITE_URL` to the canonical public origin before deploying (for example, `https://your-domain.com`, with no path). This enables canonical URLs, absolute social metadata, the sitemap, the robots sitemap entry, and Organization structured data. These absolute URLs are omitted while `SITE_URL` is unset so development or placeholder URLs are not published to crawlers!
