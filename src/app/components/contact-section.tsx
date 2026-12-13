@@ -137,11 +137,16 @@ export default function ContactSection({
 
         <div className="contact-path-options" aria-label="Programs to explore">
           {[copy.first, copy.second].map((path, index) => (
-            <div className="contact-path-card" key={path.title}>
+            <a
+              className="contact-path-card"
+              href="#contact-form"
+              key={path.title}
+              aria-label={`Go to enquiry form for ${path.title}`}
+            >
               <span className={`contact-path-index${index === 1 ? " amber" : ""}`}>0{index + 1}</span>
               <div><strong>{path.title}</strong><small>{path.detail}</small></div>
               <span className="contact-path-arrow" aria-hidden="true">↗</span>
-            </div>
+            </a>
           ))}
         </div>
 
@@ -151,7 +156,7 @@ export default function ContactSection({
         </div>
       </div>
 
-      <div className="contact-form-card">
+      <div id="contact-form" className="contact-form-card" tabIndex={-1}>
         <div className="contact-form-banner">
           <div>
             <span className="contact-form-step">STUDENT ENQUIRY</span>

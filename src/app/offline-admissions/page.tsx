@@ -5,7 +5,7 @@ import ContactSection from "../components/contact-section";
 
 export const metadata = createPageMetadata(
   "/offline-admissions",
-  "Offline Degree Programs | CareerMeet",
+  "Offline UG & PG Degree Admissions Guidance in India | CareerMeet",
   "Explore offline undergraduate and postgraduate degree programs with personalized admissions guidance from CareerMeet.",
 );
 
@@ -45,16 +45,16 @@ const benefits: { icon: IconName; title: string; description: string }[] = [
 
 function CampusArtwork() {
   return (
-    <div className="offline-campus-art" aria-hidden="true">
-      <div className="offline-campus-sky" />
-      <div className="offline-campus-trees"><i /><i /><i /><b /></div>
-      <div className="offline-campus-lawn" />
-      <div className="offline-campus-building">
-        <div className="offline-campus-pediment"><i /></div>
-        <div className="offline-campus-roof" />
-        <div className="offline-campus-columns"><i /><i /><i /><i /><i /></div>
-        <div className="offline-campus-entrance" />
-        <div className="offline-campus-steps" />
+    <div className="online-hero-visual" aria-hidden="true">
+      <div className="online-hero-orbit" />
+      <div className="online-hero-photo-frame">
+        <Image
+          src="/offline-hero-student-female.png"
+          alt=""
+          fill
+          sizes="(max-width: 1100px) 52vw, 50vw"
+          className="offline-campus-photo"
+        />
       </div>
     </div>
   );
@@ -73,7 +73,7 @@ function ProgramCard({ level }: { level: "ug" | "pg" }) {
           ? "Start your career journey with the right undergraduate program from leading universities and colleges."
           : "Advance your expertise with industry-relevant postgraduate degree programs from trusted institutions."}</p>
         <div className="offline-program-tags">{programs.map((program) => <span key={program}>{program}</span>)}</div>
-        <a className="button offline-program-button" href="#contact">
+        <a className="button offline-program-button" href="#contact-form">
           Get Career Guidance for Offline Degree Programs<Icon name="arrow" />
         </a>
       </div>
@@ -110,10 +110,10 @@ export default function OfflineAdmissionsPage() {
       <section className="offline-hero" aria-labelledby="offline-title">
         <div className="offline-hero-copy">
           <span className="offline-kicker"><Icon name="campus" />Offline Degree Admissions</span>
-          <h1 id="offline-title">Offline <em>Admissions</em></h1>
+          <h1 id="offline-title">Choose Your Campus.<br /><em>Grow Without Limits.</em></h1>
           <p>Get admission to top universities and colleges across India with expert guidance, personalized support, and a seamless admission process for your dream program.</p>
           <div className="offline-hero-actions">
-            <a className="button button-amber" href="#contact">Get Career Guidance for Offline Degree Programs<Icon name="arrow" /></a>
+            <a className="button button-amber" href="#contact-form">Get Career Guidance for Offline Degree Programs<Icon name="arrow" /></a>
           </div>
         </div>
         <CampusArtwork />
@@ -148,7 +148,7 @@ export default function OfflineAdmissionsPage() {
 
       <section className="contact-band section-shell">
         <div><span className="section-kicker">Your next step starts here</span><h2>Let’s find the right offline degree program for you.</h2></div>
-        <a className="button button-amber" href="#contact">Get Career Guidance for Offline Degree Programs <Icon name="arrow" /></a>
+        <a className="button button-amber" href="#contact-form">Get Career Guidance for Offline Degree Programs <Icon name="arrow" /></a>
       </section>
 
       <footer className="site-footer section-shell">

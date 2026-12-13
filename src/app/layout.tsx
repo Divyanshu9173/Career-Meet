@@ -17,7 +17,7 @@ const sourceSans3 = Source_Sans_3({
 
 const homeMetadata = createPageMetadata(
   "/",
-  "CareerMeet | Online & Offline Degree Guidance",
+  "Online & Offline Degree Admissions Guidance | CareerMeet",
   "Compare online and offline degree programs, explore universities, and get personalized admission guidance with CareerMeet.",
 );
 

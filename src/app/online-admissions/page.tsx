@@ -5,7 +5,7 @@ import ContactSection from "../components/contact-section";
 
 export const metadata = createPageMetadata(
   "/online-admissions",
-  "Online Degree Programs | CareerMeet",
+  "Online UG & PG Degree Admissions Guidance | CareerMeet",
   "Explore flexible online undergraduate and postgraduate degree programs with personalized admission guidance from CareerMeet.",
 );
 
@@ -58,7 +58,7 @@ function OnlineProgramCard({ level }: { level: "ug" | "pg" }) {
           ? "Build a strong foundation with flexible online degrees designed around your goals."
           : "Deepen your expertise with online postgraduate degree programs that fit your schedule."}</p>
         <div className="online-program-tags">{programs.map((program) => <span key={program}>{program}</span>)}</div>
-        <a className="button online-program-button" href="#contact">
+        <a className="button online-program-button" href="#contact-form">
           Get Career Guidance for Online Degree Programs<Icon name="arrow" />
         </a>
       </div>
@@ -75,12 +75,16 @@ function OnlineProgramCard({ level }: { level: "ug" | "pg" }) {
   );
 }
 
-function OnlineHeroLaptop() {
+function OnlineHeroStudents() {
   return (
-    <div className="online-hero-laptop-art" aria-hidden="true">
-      <div className="illustration-plant"><i /><i /><i /></div>
-      <div className="illustration-laptop"><div><span /></div><b /></div>
-      <div className="illustration-books"><i /><i /><i /></div>
+    <div className="online-hero-photo-frame" aria-hidden="true">
+      <Image
+        src="/online-hero-students.png"
+        alt=""
+        fill
+        sizes="(max-width: 1100px) 52vw, 50vw"
+        className="online-hero-photo"
+      />
     </div>
   );
 }
@@ -108,13 +112,13 @@ export default function OnlineAdmissionsPage() {
           <h1 id="online-title">Learn on Your Terms.<br /><em>Grow Without Limits.</em></h1>
           <p>Choose flexible online degree programs from trusted universities, with expert guidance to help you take the next step toward your goals.</p>
           <div className="online-hero-actions">
-            <a className="button button-amber" href="#contact">Get Career Guidance for Online Degree Programs<Icon name="arrow" /></a>
+            <a className="button button-amber" href="#contact-form">Get Career Guidance for Online Degree Programs<Icon name="arrow" /></a>
           </div>
         </div>
         <div className="online-hero-visual" aria-hidden="true">
           <div className="online-hero-orbit" />
           <div className="online-hero-sparkle" aria-hidden="true">✦</div>
-          <OnlineHeroLaptop />
+          <OnlineHeroStudents />
           <div className="online-float-card online-float-one"><Icon name="laptop" /><span>Study from<br />Anywhere</span></div>
           <div className="online-float-card online-float-two"><Icon name="clock" /><span>Your Schedule,<br />Your Pace</span></div>
         </div>
@@ -149,7 +153,7 @@ export default function OnlineAdmissionsPage() {
 
       <section className="contact-band section-shell">
         <div><span className="section-kicker">Your next step starts here</span><h2>Let’s find an online degree program for you.</h2></div>
-        <a className="button button-amber" href="#contact">Get Career Guidance for Online Degree Programs <Icon name="arrow" /></a>
+        <a className="button button-amber" href="#contact-form">Get Career Guidance for Online Degree Programs <Icon name="arrow" /></a>
       </section>
 
       <footer className="site-footer section-shell">

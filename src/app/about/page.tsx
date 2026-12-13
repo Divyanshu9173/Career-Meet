@@ -4,7 +4,7 @@ import { createPageMetadata } from "../seo";
 
 export const metadata = createPageMetadata(
   "/about",
-  "About CareerMeet | Admissions Guidance",
+  "About CareerMeet | Degree Admissions Guidance",
   "Learn how CareerMeet helps students explore online and offline degree programs and navigate admissions with personalized guidance.",
 );
 
